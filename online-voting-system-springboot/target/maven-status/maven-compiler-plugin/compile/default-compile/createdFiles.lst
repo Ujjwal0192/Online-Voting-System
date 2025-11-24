@@ -1,0 +1,14 @@
+com\example\votingsystem\controller\VoterController.class
+com\example\votingsystem\service\VoteService.class
+com\example\votingsystem\VotingSystemApplication.class
+com\example\votingsystem\service\impl\AuthServiceImpl.class
+com\example\votingsystem\controller\AdminController.class
+com\example\votingsystem\service\AuthService.class
+com\example\votingsystem\repository\VoterRepository.class
+com\example\votingsystem\repository\VoterRepository$VoterRowMapper.class
+com\example\votingsystem\service\impl\VoteServiceImpl.class
+com\example\votingsystem\model\Voter.class
+com\example\votingsystem\repository\CandidateRepository$CandidateRowMapper.class
+com\example\votingsystem\repository\CandidateRepository.class
+com\example\votingsystem\controller\AuthController.class
+com\example\votingsystem\model\Candidate.class

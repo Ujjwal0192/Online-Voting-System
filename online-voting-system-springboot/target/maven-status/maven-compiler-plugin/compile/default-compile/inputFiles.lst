@@ -1,0 +1,12 @@
+C:\Users\ujjwa\Downloads\online-voting-system-springboot\src\main\java\com\example\votingsystem\controller\AdminController.java
+C:\Users\ujjwa\Downloads\online-voting-system-springboot\src\main\java\com\example\votingsystem\controller\AuthController.java
+C:\Users\ujjwa\Downloads\online-voting-system-springboot\src\main\java\com\example\votingsystem\controller\VoterController.java
+C:\Users\ujjwa\Downloads\online-voting-system-springboot\src\main\java\com\example\votingsystem\model\Candidate.java
+C:\Users\ujjwa\Downloads\online-voting-system-springboot\src\main\java\com\example\votingsystem\model\Voter.java
+C:\Users\ujjwa\Downloads\online-voting-system-springboot\src\main\java\com\example\votingsystem\repository\CandidateRepository.java
+C:\Users\ujjwa\Downloads\online-voting-system-springboot\src\main\java\com\example\votingsystem\repository\VoterRepository.java
+C:\Users\ujjwa\Downloads\online-voting-system-springboot\src\main\java\com\example\votingsystem\service\AuthService.java
+C:\Users\ujjwa\Downloads\online-voting-system-springboot\src\main\java\com\example\votingsystem\service\impl\AuthServiceImpl.java
+C:\Users\ujjwa\Downloads\online-voting-system-springboot\src\main\java\com\example\votingsystem\service\impl\VoteServiceImpl.java
+C:\Users\ujjwa\Downloads\online-voting-system-springboot\src\main\java\com\example\votingsystem\service\VoteService.java
+C:\Users\ujjwa\Downloads\online-voting-system-springboot\src\main\java\com\example\votingsystem\VotingSystemApplication.java

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Dashboard</title>
+</head>
+<body>
+<h2>Admin Dashboard</h2>
+<p>Welcome, <span th:text="${admin.username}"></span> (Admin)</p>
+<a th:href="@{/logout}">Logout</a>
+
+<h3>Voting Results</h3>
+<table border="1" cellpadding="5" cellspacing="0">
+    <thead>
+    <tr>
+        <th>Name</th>
+        <th>Party</th>
+        <th>Description</th>
+        <th>Total Votes</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr th:each="candidate : ${candidates}">
+        <td th:text="${candidate.name}"></td>
+        <td th:text="${candidate.party}"></td>
+        <td th:text="${candidate.description}"></td>
+        <td th:text="${candidate.voteCount}"></td>
+    </tr>
+    </tbody>
+</table>
+
+</body>
+</html>

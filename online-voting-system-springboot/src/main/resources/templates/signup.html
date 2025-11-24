@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title><!DOCTYPE html>
+    <html xmlns:th="http://www.thymeleaf.org">
+    <head>
+        <meta charset="UTF-8">
+        <title>Signup - Online Voting System</title>
+    </head>
+    <body>
+    <h2>Online Voting Management System</h2>
+    <h3>Signup</h3>
+
+    <form th:action="@{/signup}" method="post">
+        <label>Username:
+            <input type="text" name="username" required>
+        </label><br/><br/>
+        <label>Password:
+            <input type="password" name="password" required>
+        </label><br/><br/>
+        <button type="submit">Create Account</button>
+    </form>
+
+    <p th:if="${error}" th:text="${error}" style="color:red;"></p>
+    <p th:if="${message}" th:text="${message}" style="color:green;"></p>
+
+    <p>Already have an account? <a th:href="@{/login}">Login here</a></p>
+    </body>
+    </html>
+
+</head>
+<body>
+
+</body>
+</html>

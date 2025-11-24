@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Online Voting System - Login</title>
+</head>
+<body>
+<h2>Online Voting Management System</h2>
+<h3>Login</h3>
+
+<form th:action="@{/login}" method="post">
+    <label>Username:
+        <input type="text" name="username" required>
+    </label><br/><br/>
+    <label>Password:
+        <input type="password" name="password" required>
+    </label><br/><br/>
+    <!-- NEW: optional admin token -->
+    <label>Admin Token (optional):
+        <input type="password" name="adminToken">
+    </label><br/><br/>
+    <button type="submit">Login</button>
+</form>
+
+<p>Don't have an account?
+    <a th:href="@{/signup}">Signup here</a>
+</p>
+
+<p th:if="${error}" th:text="${error}" style="color:red;"></p>
+</body>
+</html>

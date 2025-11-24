@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Voter Dashboard</title>
+</head>
+<body>
+<h2>Voter Dashboard</h2>
+<p>Welcome, <span th:text="${voter.username}"></span>!</p>
+<a th:href="@{/logout}">Logout</a>
+
+<div th:if="${message}" style="color:green;" th:text="${message}"></div>
+<div th:if="${error}" style="color:red;" th:text="${error}"></div>
+
+<h3>Candidates</h3>
+<p th:if="${voter.hasVoted}">You have already cast your vote.</p>
+
+<table border="1" cellpadding="5" cellspacing="0">
+    <thead>
+    <tr>
+        <th>Name</th>
+        <th>Party</th>
+        <th>Description</th>
+        <th>Action</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr th:each="candidate : ${candidates}">
+        <td th:text="${candidate.name}"></td>
+        <td th:text="${candidate.party}"></td>
+        <td th:text="${candidate.description}"></td>
+        <td>
+            <form th:if="${!voter.hasVoted}" th:action="@{/voter/vote}" method="post">
+                <input type="hidden" name="candidateId" th:value="${candidate.id}">
+                <button type="submit">Vote</button>
+            </form>
+            <span th:if="${voter.hasVoted}">Vote Locked</span>
+        </td>
+    </tr>
+    </tbody>
+</table>
+
+</body>
+</html>
