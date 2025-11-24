@@ -1,0 +1,1 @@
+Online Voting System is a secure web application that enables administrators to manage candidates and monitor results while voters register and cast votes digitally. It ensures one-person-one-vote, real-time counting, admin token authentication, and a modern responsive interface for transparent, efficient and reliable election management.
